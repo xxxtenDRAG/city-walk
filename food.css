@@ -1,0 +1,279 @@
+/* 美食页专属样式。公共接口（.site-header / .nav / .to-top / .nav-toggle）
+   由 A 在 common.css 定义，本文件不重复定义、不覆盖。 */
+
+.food-hero {
+  position: relative;
+  padding: 4.5rem 1.5rem 3.5rem;
+  text-align: center;
+  background: linear-gradient(150deg, #fdf3e4 0%, #f6dfc4 55%, #eec9a6 100%);
+  border-bottom: 1px solid #e6d3bb;
+}
+
+.food-hero__eyebrow {
+  margin: 0 0 0.75rem;
+  font-size: 0.78rem;
+  letter-spacing: 0.28em;
+  color: #9a6b3f;
+}
+
+.food-hero h1 {
+  margin: 0;
+  font-size: clamp(2.2rem, 6vw, 3.6rem);
+  letter-spacing: 0.12em;
+  color: #6b3f24;
+}
+
+.food-hero__intro {
+  margin: 1rem auto 0;
+  max-width: 34rem;
+  color: #7d5b43;
+  line-height: 1.8;
+}
+
+.food-section,
+.message-section {
+  max-width: 68rem;
+  margin: 0 auto;
+  padding: 3rem 1.5rem;
+}
+
+.section-heading {
+  margin-bottom: 1.75rem;
+}
+
+.section-heading h2 {
+  margin: 0 0 0.5rem;
+  font-size: 1.6rem;
+  color: #5d3a24;
+}
+
+.section-heading p {
+  margin: 0;
+  color: #8a6b56;
+  line-height: 1.7;
+}
+
+/* 双列卡片 + 交替背景 */
+.food-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1.25rem;
+}
+
+.food-card {
+  padding: 1.25rem;
+  border: 1px solid #e8ddcd;
+  border-radius: 14px;
+  box-shadow: 0 6px 18px rgba(107, 63, 36, 0.06);
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.food-card:nth-child(odd) {
+  background: #fffdf9;
+}
+
+.food-card:nth-child(even) {
+  background: #fff6e9;
+}
+
+.food-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 12px 26px rgba(107, 63, 36, 0.12);
+}
+
+.food-card figure {
+  margin: 0;
+}
+
+.food-visual {
+  height: 9rem;
+  border-radius: 10px;
+  border: 1px solid rgba(107, 63, 36, 0.1);
+}
+
+.food-visual--tea       { background: linear-gradient(135deg, #f9e8c6, #e6c27f); }
+.food-visual--roll      { background: linear-gradient(135deg, #fdf0d8, #e8d09c); }
+.food-visual--congee    { background: linear-gradient(135deg, #f4ece0, #cfbda6); }
+.food-visual--noodle    { background: linear-gradient(135deg, #f6e2b8, #d8a860); }
+.food-visual--goose     { background: linear-gradient(135deg, #e8b184, #a95e39); }
+.food-visual--milk      { background: linear-gradient(135deg, #fdf6ef, #e8d8c8); }
+.food-visual--offal     { background: linear-gradient(135deg, #ddb08c, #8f5a3a); }
+.food-visual--claypot   { background: linear-gradient(135deg, #d9b28a, #8b5e3c); }
+
+.food-card figcaption h3 {
+  margin: 1rem 0 0.25rem;
+  font-size: 1.25rem;
+  color: #5d3a24;
+}
+
+.food-card figcaption p {
+  margin: 0 0 0.75rem;
+  color: #8a6b56;
+  font-size: 0.92rem;
+}
+
+/* 半星评分：底层灰星 + 上层按百分比裁切的金星 */
+.rating {
+  position: relative;
+  display: inline-block;
+  font-size: 1.6rem;
+  line-height: 1;
+  letter-spacing: 0.08em;
+  cursor: pointer;
+  user-select: none;
+  -webkit-user-select: none;
+}
+
+.rating:focus-visible {
+  outline: 2px solid #b9743b;
+  outline-offset: 4px;
+  border-radius: 4px;
+}
+
+.rating-base {
+  color: #ddd5c9;
+}
+
+.rating-fill {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 0;
+  overflow: hidden;
+  white-space: nowrap;
+  color: #e8a33d;
+  pointer-events: none;
+}
+
+/* 表单实时校验 */
+.message-form {
+  display: grid;
+  gap: 1rem;
+  max-width: 34rem;
+  padding: 1.5rem;
+  border: 1px solid #e8ddcd;
+  border-radius: 14px;
+  background: #fffdf9;
+}
+
+.field label {
+  display: block;
+  margin-bottom: 0.35rem;
+  font-weight: 600;
+  color: #5d3a24;
+}
+
+.field input,
+.field textarea {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 0.65rem 0.75rem;
+  border: 1px solid #d8ccbc;
+  border-radius: 8px;
+  font: inherit;
+  color: #4a3527;
+  background: #fff;
+}
+
+.field input:focus,
+.field textarea:focus {
+  outline: 2px solid #d8a66c;
+  outline-offset: 1px;
+}
+
+.field.is-invalid input,
+.field.is-invalid textarea {
+  border-color: #c0392b;
+}
+
+.field.is-valid input,
+.field.is-valid textarea {
+  border-color: #2e8b57;
+}
+
+.field-error {
+  display: block;
+  min-height: 1.25rem;
+  margin-top: 0.25rem;
+  font-size: 0.85rem;
+  color: #c0392b;
+}
+
+.submit-btn {
+  justify-self: start;
+  padding: 0.7rem 1.6rem;
+  border: 0;
+  border-radius: 999px;
+  background: #a9663a;
+  color: #fff;
+  font: inherit;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+
+.submit-btn:hover {
+  background: #8d512b;
+}
+
+.message-list-title {
+  margin: 2rem 0 0.75rem;
+  font-size: 1.2rem;
+  color: #5d3a24;
+}
+
+.message-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  max-width: 44rem;
+  border: 1px solid #e8ddcd;
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+/* 留言列表奇偶行交替背景 */
+.message-list li {
+  padding: 0.9rem 1rem;
+  line-height: 1.7;
+  color: #4a3527;
+}
+
+.message-list li:nth-child(odd) {
+  background: #fff9f0;
+}
+
+.message-list li:nth-child(even) {
+  background: #f4ece0;
+}
+
+.message-list__meta {
+  display: block;
+  font-size: 0.8rem;
+  color: #9a7b62;
+}
+
+.message-list__empty {
+  color: #9a7b62;
+  font-style: italic;
+}
+
+/* 760px 以下切单列 */
+@media (max-width: 760px) {
+  .food-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .food-hero {
+    padding: 3.2rem 1.25rem 2.5rem;
+  }
+
+  .food-section,
+  .message-section {
+    padding: 2rem 1.25rem;
+  }
+
+  .food-visual {
+    height: 7rem;
+  }
+}

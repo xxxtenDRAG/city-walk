@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="广州城市漫游 · 美食地图，用双列卡片、半星评分、实时校验与本地留言展示广州味道。">
+  <title>广州味道 · 广州城市漫游</title>
+  <!-- 公共模块由 A 在 a-home 编写并合并进 dev；本页只按约定接口引用，不创建同名文件 -->
+  <link rel="stylesheet" href="common.css">
+  <link rel="stylesheet" href="food.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="index.html">City Walk · 广州</a>
+    <button class="nav-toggle" type="button" aria-label="展开导航" aria-expanded="false">菜单</button>
+    <nav class="nav" aria-label="主导航">
+      <a href="index.html">首页</a>
+      <a href="spots.html">景点</a>
+      <a href="food.html">美食</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="food-hero">
+      <p class="food-hero__eyebrow">CITY WALK · GUANGZHOU</p>
+      <h1>广州味道</h1>
+      <p class="food-hero__intro">从早茶到夜宵，一张舌尖上的漫游地图。</p>
+    </section>
+
+    <section class="food-section" aria-labelledby="food-list-title">
+      <div class="section-heading">
+        <h2 id="food-list-title">推荐美食</h2>
+        <p>给喜欢的味道打个分：悬停预览半星，点击锁定，再点同一星级取消。</p>
+      </div>
+
+      <div class="food-grid">
+        <article class="food-card">
+          <figure>
+            <div class="food-visual food-visual--tea" aria-hidden="true"></div>
+            <figcaption>
+              <h3>虾饺</h3>
+              <p>皮薄透亮，早茶头牌</p>
+            </figcaption>
+          </figure>
+          <div class="rating" data-key="shrimp-dumpling" data-value="0" role="slider" tabindex="0" aria-label="虾饺评分" aria-valuemin="0" aria-valuemax="5" aria-valuenow="0">
+            <span class="rating-base" aria-hidden="true">★★★★★</span>
+            <span class="rating-fill" aria-hidden="true">★★★★★</span>
+          </div>
+        </article>
+
+        <article class="food-card">
+          <figure>
+            <div class="food-visual food-visual--roll" aria-hidden="true"></div>
+            <figcaption>
+              <h3>肠粉</h3>
+              <p>米浆现蒸，豉油提鲜</p>
+            </figcaption>
+          </figure>
+          <div class="rating" data-key="rice-roll" data-value="0" role="slider" tabindex="0" aria-label="肠粉评分" aria-valuemin="0" aria-valuemax="5" aria-valuenow="0">
+            <span class="rating-base" aria-hidden="true">★★★★★</span>
+            <span class="rating-fill" aria-hidden="true">★★★★★</span>
+          </div>
+        </article>
+
+        <article class="food-card">
+          <figure>
+            <div class="food-visual food-visual--congee" aria-hidden="true"></div>
+            <figcaption>
+              <h3>艇仔粥</h3>
+              <p>荔湾水乡的一碗烟火</p>
+            </figcaption>
+          </figure>
+          <div class="rating" data-key="boat-congee" data-value="0" role="slider" tabindex="0" aria-label="艇仔粥评分" aria-valuemin="0" aria-valuemax="5" aria-valuenow="0">
+            <span class="rating-base" aria-hidden="true">★★★★★</span>
+            <span class="rating-fill" aria-hidden="true">★★★★★</span>
+          </div>
+        </article>
+
+        <article class="food-card">
+          <figure>
+            <div class="food-visual food-visual--noodle" aria-hidden="true"></div>
+            <figcaption>
+              <h3>云吞面</h3>
+              <p>竹升面配鲜虾云吞</p>
+            </figcaption>
+          </figure>
+          <div class="rating" data-key="wonton-noodle" data-value="0" role="slider" tabindex="0" aria-label="云吞面评分" aria-valuemin="0" aria-valuemax="5" aria-valuenow="0">
+            <span class="rating-base" aria-hidden="true">★★★★★</span>
+            <span class="rating-fill" aria-hidden="true">★★★★★</span>
+          </div>
+        </article>
+
+        <article class="food-card">
+          <figure>
+            <div class="food-visual food-visual--goose" aria-hidden="true"></div>
+            <figcaption>
+              <h3>烧鹅</h3>
+              <p>荔枝木烤出脆皮油香</p>
+            </figcaption>
+          </figure>
+          <div class="rating" data-key="roast-goose" data-value="0" role="slider" tabindex="0" aria-label="烧鹅评分" aria-valuemin="0" aria-valuemax="5" aria-valuenow="0">
+            <span class="rating-base" aria-hidden="true">★★★★★</span>
+            <span class="rating-fill" aria-hidden="true">★★★★★</span>
+          </div>
+        </article>
+
+        <article class="food-card">
+          <figure>
+            <div class="food-visual food-visual--milk" aria-hidden="true"></div>
+            <figcaption>
+              <h3>双皮奶</h3>
+              <p>顺德甜品，奶香凝脂</p>
+            </figcaption>
+          </figure>
+          <div class="rating" data-key="double-skin-milk" data-value="0" role="slider" tabindex="0" aria-label="双皮奶评分" aria-valuemin="0" aria-valuemax="5" aria-valuenow="0">
+            <span class="rating-base" aria-hidden="true">★★★★★</span>
+            <span class="rating-fill" aria-hidden="true">★★★★★</span>
+          </div>
+        </article>
+
+        <article class="food-card">
+          <figure>
+            <div class="food-visual food-visual--offal" aria-hidden="true"></div>
+            <figcaption>
+              <h3>牛杂</h3>
+              <p>街角小锅，萝卜吸满汤汁</p>
+            </figcaption>
+          </figure>
+          <div class="rating" data-key="beef-offal" data-value="0" role="slider" tabindex="0" aria-label="牛杂评分" aria-valuemin="0" aria-valuemax="5" aria-valuenow="0">
+            <span class="rating-base" aria-hidden="true">★★★★★</span>
+            <span class="rating-fill" aria-hidden="true">★★★★★</span>
+          </div>
+        </article>
+
+        <article class="food-card">
+          <figure>
+            <div class="food-visual food-visual--claypot" aria-hidden="true"></div>
+            <figcaption>
+              <h3>煲仔饭</h3>
+              <p>瓦锅底焦香，腊味渗油</p>
+            </figcaption>
+          </figure>
+          <div class="rating" data-key="claypot-rice" data-value="0" role="slider" tabindex="0" aria-label="煲仔饭评分" aria-valuemin="0" aria-valuemax="5" aria-valuenow="0">
+            <span class="rating-base" aria-hidden="true">★★★★★</span>
+            <span class="rating-fill" aria-hidden="true">★★★★★</span>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="message-section" aria-labelledby="message-title">
+      <div class="section-heading">
+        <h2 id="message-title">留下你的味道</h2>
+        <p>校验提示实时出现，留言保存在本机浏览器，刷新后依然可见。</p>
+      </div>
+
+      <form id="message-form" class="message-form" novalidate>
+        <div class="field">
+          <label for="msg-name">昵称</label>
+          <input id="msg-name" name="name" type="text" required minlength="2" autocomplete="nickname" aria-describedby="name-error">
+          <span class="field-error" id="name-error" data-for="msg-name" aria-live="polite"></span>
+        </div>
+        <div class="field">
+          <label for="msg-email">邮箱</label>
+          <input id="msg-email" name="email" type="email" required autocomplete="email" aria-describedby="email-error">
+          <span class="field-error" id="email-error" data-for="msg-email" aria-live="polite"></span>
+        </div>
+        <div class="field">
+          <label for="msg-text">留言</label>
+          <textarea id="msg-text" name="text" required minlength="5" rows="3" aria-describedby="text-error"></textarea>
+          <span class="field-error" id="text-error" data-for="msg-text" aria-live="polite"></span>
+        </div>
+        <button type="submit" class="submit-btn">提交留言</button>
+      </form>
+
+      <h3 class="message-list-title">留言墙</h3>
+      <ul id="message-list" class="message-list" aria-live="polite"></ul>
+    </section>
+  </main>
+
+  <div class="to-top" role="button" tabindex="0" aria-label="回到顶部">↑</div>
+
+  <!-- 公共脚本由 A 提供；缺失时本页功能不依赖它 -->
+  <script src="common.js"></script>
+  <script src="food.js"></script>
+</body>
+</html>
