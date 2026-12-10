@@ -7,7 +7,7 @@
   <title>广州味道 · 广州城市漫游</title>
   <!-- 公共模块由 A 在 a-home 编写并合并进 dev；本页只按约定接口引用，不创建同名文件 -->
   <link rel="stylesheet" href="common.css">
-  <link rel="stylesheet" href="food.css?v=20261210">
+  <link rel="stylesheet" href="food.css?v=20261210d">
 </head>
 <body>
   <header class="site-header">
@@ -170,27 +170,31 @@
         <p>校验提示实时出现，留言保存在本机浏览器，刷新后依然可见。</p>
       </div>
 
-      <form id="message-form" class="message-form" novalidate>
-        <div class="field">
-          <label for="msg-name">昵称</label>
-          <input id="msg-name" name="name" type="text" required minlength="2" autocomplete="nickname" aria-describedby="name-error">
-          <span class="field-error" id="name-error" data-for="msg-name" aria-live="polite"></span>
-        </div>
-        <div class="field">
-          <label for="msg-email">邮箱</label>
-          <input id="msg-email" name="email" type="email" required autocomplete="email" aria-describedby="email-error">
-          <span class="field-error" id="email-error" data-for="msg-email" aria-live="polite"></span>
-        </div>
-        <div class="field">
-          <label for="msg-text">留言</label>
-          <textarea id="msg-text" name="text" required minlength="5" rows="3" aria-describedby="text-error"></textarea>
-          <span class="field-error" id="text-error" data-for="msg-text" aria-live="polite"></span>
-        </div>
-        <button type="submit" class="submit-btn">提交留言</button>
-      </form>
+      <div class="message-layout">
+        <form id="message-form" class="message-form" novalidate>
+          <div class="field">
+            <label for="msg-name">昵称</label>
+            <input id="msg-name" name="name" type="text" required minlength="2" autocomplete="nickname" aria-describedby="name-error">
+            <span class="field-error" id="name-error" data-for="msg-name" aria-live="polite"></span>
+          </div>
+          <div class="field">
+            <label for="msg-email">邮箱</label>
+            <input id="msg-email" name="email" type="email" required autocomplete="email" aria-describedby="email-error">
+            <span class="field-error" id="email-error" data-for="msg-email" aria-live="polite"></span>
+          </div>
+          <div class="field">
+            <label for="msg-text">留言</label>
+            <textarea id="msg-text" name="text" required minlength="5" rows="3" aria-describedby="text-error"></textarea>
+            <span class="field-error" id="text-error" data-for="msg-text" aria-live="polite"></span>
+          </div>
+          <button type="submit" class="submit-btn">提交留言</button>
+        </form>
 
-      <h3 class="message-list-title">留言墙</h3>
-      <ul id="message-list" class="message-list" aria-live="polite"></ul>
+      <div class="message-wall">
+        <h3 class="message-list-title">留言墙</h3>
+        <ul id="message-list" class="message-list" aria-live="polite"></ul>
+      </div>
+      </div>
     </section>
   </main>
 

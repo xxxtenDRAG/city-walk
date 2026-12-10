@@ -176,6 +176,10 @@
       var empty = document.createElement('li');
       empty.className = 'message-list__empty';
       empty.textContent = '还没有留言，来留下第一条吧。';
+      var emptyTip = document.createElement('span');
+      emptyTip.className = 'message-list__empty-tip';
+      emptyTip.textContent = '你写下的第一口广州味道，会留在这里。';
+      empty.appendChild(emptyTip);
       list.appendChild(empty);
       return;
     }
