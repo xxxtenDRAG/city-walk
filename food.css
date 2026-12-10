@@ -89,6 +89,16 @@
   height: 9rem;
   border-radius: 10px;
   border: 1px solid rgba(107, 63, 36, 0.1);
+  overflow: hidden;
+}
+
+/* 图片铺满卡片视觉区并居中裁切；下方渐变作为图片加载失败时的兜底 */
+.food-visual img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
 }
 
 .food-visual--tea       { background: linear-gradient(135deg, #f9e8c6, #e6c27f); }
