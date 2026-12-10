@@ -198,10 +198,48 @@
     });
   }
 
+  // ---------- 回到顶部（本地实现，不依赖 common.js） ----------
+  function initToTop() {
+    if (!document.querySelector) return;
+    var btn = document.querySelector('.food-totop');
+    if (!btn) return;
+
+    var reduce = false;
+    try {
+      reduce = !!(window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches);
+    } catch (e) {
+      reduce = false;
+    }
+
+    function goTop() {
+      if (!reduce) {
+        try {
+          window.scrollTo({ top: 0, behavior: 'smooth' });
+          return;
+        } catch (e) {
+          // 老浏览器不支持 options 形式，降级为立即跳转
+        }
+      }
+      window.scrollTo(0, 0);
+    }
+
+    function sync() {
+      var y = typeof window.pageYOffset === 'number' ? window.pageYOffset : window.scrollY || 0;
+      btn.classList.toggle('is-visible', y > 240);
+    }
+
+    btn.addEventListener('click', goTop);
+    if (window.addEventListener) {
+      window.addEventListener('scroll', sync, { passive: true });
+    }
+    sync();
+  }
+
   function boot() {
     initRatings();
     initForm();
     renderMessages();
+    initToTop();
   }
 
   // 测试钩子：仅在受控测试中读取，不改变页面行为

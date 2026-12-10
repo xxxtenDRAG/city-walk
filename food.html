@@ -7,7 +7,7 @@
   <title>广州味道 · 广州城市漫游</title>
   <!-- 公共模块由 A 在 a-home 编写并合并进 dev；本页只按约定接口引用，不创建同名文件 -->
   <link rel="stylesheet" href="common.css">
-  <link rel="stylesheet" href="food.css?v=20261210d">
+  <link rel="stylesheet" href="food.css?v=20261210e">
 </head>
 <body>
   <header class="site-header">
@@ -198,10 +198,16 @@
     </section>
   </main>
 
-  <div class="to-top" role="button" tabindex="0" aria-label="回到顶部">↑</div>
+  <!-- 回到顶部：C 自有实现（独立命名空间），不依赖 common.css / common.js -->
+  <button type="button" class="food-totop" aria-label="回到顶部" title="回到顶部">
+    <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false">
+      <path d="M12 18V6M5.5 12.5 12 6l6.5 6.5" fill="none" stroke="currentColor"
+            stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+    </svg>
+  </button>
 
   <!-- 公共脚本由 A 提供；缺失时本页功能不依赖它 -->
   <script src="common.js"></script>
-  <script src="food.js"></script>
+  <script src="food.js?v=20261210e"></script>
 </body>
 </html>
