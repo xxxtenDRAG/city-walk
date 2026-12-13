@@ -14,7 +14,9 @@
       tagline: '小蛮腰的天际线名片',
       desc: '高 600 米的广州塔是城市地标，昵称"小蛮腰"。登塔可俯瞰珠江两岸，入夜后灯光变幻，与花城广场交相辉映，是广州最具辨识度的现代建筑。',
       location: '海珠区阅江西路 222 号',
-      time: '建议游览 1.5–2 小时'
+      time: '建议游览 1.5–2 小时',
+      lng: 113.3245,
+      lat: 23.1066
     },
     {
       id: 'shamian',
@@ -25,7 +27,9 @@
       tagline: '欧陆风情的江心小岛',
       desc: '沙面曾是近代广州的租界区，岛上保留着 150 多栋欧式建筑。榕树成荫、街道宁静，漫步其间仿佛穿越到百年前的通商口岸，是摄影与发呆的好去处。',
       location: '荔湾区沙面大街',
-      time: '建议游览 1.5–2 小时'
+      time: '建议游览 1.5–2 小时',
+      lng: 113.2381,
+      lat: 23.1085
     },
     {
       id: 'yongqingfang',
@@ -36,7 +40,9 @@
       tagline: '老西关的新与旧',
       desc: '永庆坊是恩宁路旧城更新的代表，骑楼街巷保留着岭南建筑肌理，又融入了文创、展览与非遗体验。粤剧艺术博物馆就在旁边，可一路串联。',
       location: '荔湾区恩宁路 94 号',
-      time: '建议游览 2–3 小时'
+      time: '建议游览 2–3 小时',
+      lng: 113.2356,
+      lat: 23.1242
     },
     {
       id: 'chen-clan-academy',
@@ -47,7 +53,9 @@
       tagline: '岭南建筑艺术的集大成',
       desc: '陈家祠是广东现存规模最大、装饰最精美的传统宗祠建筑。砖雕、木雕、石雕、陶塑、灰塑、铜铁铸、彩绘，"七绝"工艺遍布屋顶与廊檐，令人目不暇接。',
       location: '荔湾区中山七路恩龙里 34 号',
-      time: '建议游览 1.5 小时'
+      time: '建议游览 1.5 小时',
+      lng: 113.2447,
+      lat: 23.1298
     },
     {
       id: 'yuexiu-park',
@@ -58,7 +66,9 @@
       tagline: '五羊石像与古城墙',
       desc: '越秀公园是广州最大的综合性公园，五羊石雕是城市象征。园内镇海楼、古城墙、中山纪念碑错落分布，登上越秀山顶可俯瞰老城天际线。',
       location: '越秀区解放北路 988 号',
-      time: '建议游览 2 小时'
+      time: '建议游览 2 小时',
+      lng: 113.2648,
+      lat: 23.1412
     },
     {
       id: 'baiyun-mountain',
@@ -69,7 +79,9 @@
       tagline: '羊城第一秀，云海日出',
       desc: '白云山素有"羊城第一秀"之称，由 30 多座山峰组成。摩星岭是主峰，明珠楼、云台花园各有特色。清晨登山看云海日出，是老广州人最爱的日常。',
       location: '白云区广园中路 801 号',
-      time: '建议游览 3–4 小时'
+      time: '建议游览 3–4 小时',
+      lng: 113.3007,
+      lat: 23.1806
     },
     {
       id: 'lizhiwan',
@@ -80,7 +92,9 @@
       tagline: '一湾溪水绿，两岸荔枝红',
       desc: '荔枝湾涌是西关水乡的代表，沿岸骑楼与粤剧戏台相映成趣。乘花艇游涌、听一曲粤剧，再到泮溪酒家尝点心，是最地道的广州慢生活体验。',
       location: '荔湾区龙津西路',
-      time: '建议游览 1.5 小时'
+      time: '建议游览 1.5 小时',
+      lng: 113.2393,
+      lat: 23.1295
     },
     {
       id: 'dongshankou',
@@ -91,7 +105,9 @@
       tagline: '洋楼红砖里的民国记忆',
       desc: '东山口一带保留着数百栋民国时期的洋楼别墅，红砖、拱廊、阳台充满南洋风情。逵园、春园、隅园等"东山五大侨园"散落街巷，如今多已变身为咖啡馆与文创空间。',
       location: '越秀区东山口',
-      time: '建议游览 2 小时'
+      time: '建议游览 2 小时',
+      lng: 113.2859,
+      lat: 23.1301
     },
     {
       id: 'yuyin-garden',
@@ -102,7 +118,9 @@
       tagline: '岭南四大名园之精巧',
       desc: '余荫山房是清代举人邬彬的私家花园，与顺德清晖园、佛山梁园、东莞可园并称岭南四大名园。亭台楼阁藏于方寸之间，深柳堂、临池别馆处处皆景。',
       location: '番禺区南村镇北大街',
-      time: '建议游览 1–1.5 小时'
+      time: '建议游览 1–1.5 小时',
+      lng: 113.3658,
+      lat: 23.0173
     },
     {
       id: 'nanyue-king',
@@ -113,7 +131,9 @@
       tagline: '两千年前的岭南王国',
       desc: '南越王博物院由王墓展区和王宫展区组成，展示了两千多年前南越国的历史与文化。丝缕玉衣、文帝行玺金印、波斯银盒等文物，讲述着海上丝绸之路最早的故事。',
       location: '越秀区解放北路 867 号',
-      time: '建议游览 2 小时'
+      time: '建议游览 2 小时',
+      lng: 113.2624,
+      lat: 23.1449
     }
   ];
 
@@ -344,11 +364,24 @@
       if (location) location.textContent = spot.location;
       if (time) time.textContent = spot.time;
 
-      // 一键导航：百度地图 URL scheme，用景点名 + 城市搜索
+      // 一键导航：使用百度地图官方 Web URI API 直接标出景点位置
       var navBtn = document.getElementById('modal-nav');
       if (navBtn) {
-        var query = encodeURIComponent('广州 ' + spot.name);
-        navBtn.href = 'https://map.baidu.com/search/' + query;
+        var spotName = encodeURIComponent(spot.name);
+        if (typeof spot.lng === 'number' && typeof spot.lat === 'number') {
+          // 坐标使用 GCJ-02；百度 URI API 的 location 参数顺序是“纬度,经度”
+          navBtn.href = 'https://api.map.baidu.com/marker'
+            + '?location=' + spot.lat + ',' + spot.lng
+            + '&title=' + spotName
+            + '&content=' + encodeURIComponent(spot.location)
+            + '&coord_type=gcj02&output=html&src=webapp.citywalk.spots';
+        } else {
+          // 无坐标时降级到百度地图官方地点检索页
+          navBtn.href = 'https://api.map.baidu.com/place/search'
+            + '?query=' + spotName
+            + '&region=' + encodeURIComponent('广州')
+            + '&output=html&src=webapp.citywalk.spots';
+        }
         navBtn.title = '在百度地图中查看 ' + spot.name;
       }
 
