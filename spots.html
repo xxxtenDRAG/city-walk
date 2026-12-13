@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="广州城市漫游 · 景点地图，用 Tab 筛选、详情模态框与加载更多，探索广州地标、老街、园林与人文。">
+  <title>景点漫游 · 广州城市漫游</title>
+  <!-- 公共模块由 A 在 a-home 编写并合并进 dev；本页只按约定接口引用，不创建同名文件 -->
+  <link rel="stylesheet" href="common.css">
+  <link rel="stylesheet" href="spots.css?v=20261213b">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="index.html">City Walk · 广州</a>
+    <button class="nav-toggle" type="button" aria-label="展开导航" aria-expanded="false">菜单</button>
+    <nav class="nav" aria-label="主导航">
+      <a href="index.html">首页</a>
+      <a href="spots.html">景点</a>
+      <a href="food.html">美食</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="spots-hero">
+      <p class="spots-hero__eyebrow">CITY WALK · GUANGZHOU</p>
+      <h1>景点漫游</h1>
+      <p class="spots-hero__intro">从城市地标到老街深巷，一座城的千面风景，等你一步步发现。</p>
+    </section>
+
+    <!-- 精选轮播：3 秒自动切换 + 左右箭头 + 圆点指示 + 悬停暂停 + 点击打开详情 -->
+    <section class="featured-section" aria-labelledby="featured-title">
+      <div class="section-heading">
+        <h2 id="featured-title">精选推荐</h2>
+        <p>不可错过的城市名片，点击直接查看详情。</p>
+      </div>
+      <div class="carousel" id="featured-carousel" aria-roledescription="carousel" aria-label="精选景点">
+        <button type="button" class="carousel__btn carousel__btn--prev" aria-label="上一张">
+          <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" focusable="false">
+            <path d="M15 6 9 12l6 6" fill="none" stroke="currentColor"
+                  stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </button>
+        <div class="carousel__viewport">
+          <div class="carousel__track" id="carousel-track"></div>
+        </div>
+        <button type="button" class="carousel__btn carousel__btn--next" aria-label="下一张">
+          <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" focusable="false">
+            <path d="M9 6l6 6-6 6" fill="none" stroke="currentColor"
+                  stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </button>
+        <div class="carousel__dots" id="carousel-dots" role="tablist" aria-label="轮播指示器"></div>
+      </div>
+    </section>
+
+    <section class="spots-section" aria-labelledby="spots-list-title">
+      <div class="section-heading">
+        <h2 id="spots-list-title">探索景点</h2>
+        <p>选择分类快速筛选，点击卡片查看详情，向下滚动加载更多。</p>
+      </div>
+
+      <!-- Tab 筛选：4 类，事件委托 + 防抖 -->
+      <div class="tabs" role="tablist" aria-label="景点分类">
+        <button type="button" class="tab is-active" role="tab" aria-selected="true" data-category="all">全部</button>
+        <button type="button" class="tab" role="tab" aria-selected="false" data-category="landmark">地标</button>
+        <button type="button" class="tab" role="tab" aria-selected="false" data-category="oldstreet">老街</button>
+        <button type="button" class="tab" role="tab" aria-selected="false" data-category="garden">园林</button>
+        <button type="button" class="tab" role="tab" aria-selected="false" data-category="culture">人文</button>
+      </div>
+
+      <!-- 卡片容器：JS 动态渲染 -->
+      <div id="spots-grid" class="spots-grid" aria-live="polite"></div>
+
+      <!-- 加载更多 -->
+      <div class="load-more-wrap">
+        <button type="button" id="load-more-btn" class="load-more-btn">
+          加载更多
+          <span class="load-more-count" id="load-more-count"></span>
+        </button>
+      </div>
+
+      <!-- 空状态：某分类下没有景点时显示 -->
+      <div id="spots-empty" class="spots-empty" hidden>
+        <p>这个分类下暂时没有景点</p>
+        <span>试试其他分类看看？</span>
+      </div>
+    </section>
+  </main>
+
+  <!-- 详情模态框 -->
+  <div id="spot-modal" class="modal" role="dialog" aria-modal="true" aria-labelledby="modal-title" hidden>
+    <div class="modal__overlay" data-modal-close></div>
+    <div class="modal__content" role="document">
+      <button type="button" class="modal__close" aria-label="关闭" data-modal-close>
+        <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" focusable="false">
+          <path d="M6 6l12 12M18 6 6 18" fill="none" stroke="currentColor"
+                stroke-width="2.2" stroke-linecap="round"/>
+        </svg>
+      </button>
+      <figure class="modal__figure">
+        <img id="modal-image" src="" alt="">
+      </figure>
+      <div class="modal__body">
+        <span id="modal-category" class="modal__category"></span>
+        <h3 id="modal-title" class="modal__title"></h3>
+        <p id="modal-desc" class="modal__desc"></p>
+        <div class="modal__meta">
+          <span id="modal-location" class="modal__meta-item"></span>
+          <span id="modal-time" class="modal__meta-item"></span>
+        </div>
+        <a id="modal-nav" class="modal__nav-btn" href="#" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" focusable="false">
+            <path d="M12 2 4 6v6c0 4.5 3.4 8.7 8 10 4.6-1.3 8-5.5 8-10V6l-8-4z"
+                  fill="none" stroke="currentColor" stroke-width="2"
+                  stroke-linejoin="round"/>
+            <circle cx="12" cy="11" r="3" fill="none" stroke="currentColor" stroke-width="2"/>
+          </svg>
+          一键导航
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- 回到顶部：B 自有实现（独立命名空间），不依赖 common.css / common.js -->
+  <button type="button" class="spots-totop" aria-label="回到顶部" title="回到顶部">
+    <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false">
+      <path d="M12 18V6M5.5 12.5 12 6l6.5 6.5" fill="none" stroke="currentColor"
+            stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+    </svg>
+  </button>
+
+  <!-- 公共脚本由 A 提供；缺失时本页功能不依赖它 -->
+  <script src="common.js"></script>
+  <script src="spots.js?v=20261213b"></script>
+</body>
+</html>
