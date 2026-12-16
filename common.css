@@ -160,14 +160,16 @@ button { font-family: inherit; }
 .to-top.show { opacity: 1; visibility: visible; transform: translateY(0); }
 .to-top:hover { background: var(--cw-orange-dp); }
 
-/* ---------- 滚动渐入通用基元（.reveal → .visible）---------- */
-.reveal {
+/* ---------- 滚动渐入通用基元（.reveal → .visible）----------
+   渐进增强：默认内容可见；仅当 JS 正常执行（html.js）时才启用入场动画，
+   避免脚本加载失败时整页内容因 opacity:0 而不可见。 */
+.js .reveal {
   opacity: 0;
   transform: translateY(36px);
   transition: opacity 0.8s ease, transform 0.8s ease;
 }
 
-.reveal.visible { opacity: 1; transform: none; }
+.js .reveal.visible { opacity: 1; transform: none; }
 
 /* ---------- 响应式：760px 以下折叠导航 ---------- */
 @media (max-width: 760px) {

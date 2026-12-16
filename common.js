@@ -7,6 +7,9 @@
 (function () {
   'use strict';
 
+  // 0. 渐进增强标记：JS 可用时给 html 加 .js，才启用 .reveal 入场动画
+  document.documentElement.classList.add('js');
+
   // 1. 导航高亮：按 location.pathname 给当前项加 .active
   function initNavHighlight() {
     var links = document.querySelectorAll('.nav a');
