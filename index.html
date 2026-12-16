@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="广州城市漫游 · 首页。从珠江新城到西关老巷，用一条City Walk路线读懂广州的山、海、城与人。">
+  <title>广州城市漫游 · City Walk Guangzhou</title>
+  <link rel="stylesheet" href="common.css">
+  <link rel="stylesheet" href="index.css">
+</head>
+<body>
+  <!-- 公共页头：严格按 common.css / common.js 接口 -->
+  <header class="site-header">
+    <a class="brand" href="index.html">City Walk · 广州</a>
+    <button class="nav-toggle" type="button" aria-label="展开导航" aria-expanded="false">菜单</button>
+    <nav class="nav" aria-label="主导航">
+      <a href="index.html">首页</a>
+      <a href="spots.html">景点</a>
+      <a href="food.html">美食</a>
+    </nav>
+  </header>
+
+  <main>
+    <!-- Hero：渐变遮罩 + 背景缓慢缩放 -->
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero__media" aria-hidden="true"></div>
+      <div class="hero__overlay" aria-hidden="true"></div>
+      <div class="hero__content">
+        <p class="hero__eyebrow reveal">CITY WALK · GUANGZHOU</p>
+        <h1 id="hero-title" class="hero__title reveal">一城千年，步履可读</h1>
+        <p class="hero__subtitle reveal">从珠江新城到西关老巷，用一双脚读懂广州的山、海、城与人。</p>
+        <a href="spots.html" class="hero__cta reveal">开始漫游 <span aria-hidden="true">→</span></a>
+      </div>
+      <div class="hero__scroll" aria-hidden="true">
+        <span>向下滚动</span>
+        <span class="hero__chevron">⌄</span>
+      </div>
+    </section>
+
+    <!-- 轮播：3 秒自动 + 左右箭头 + 圆点 + 悬停暂停 -->
+    <section class="home-section carousel-section" aria-labelledby="carousel-title">
+      <div class="wrap">
+        <header class="section-head reveal">
+          <h2 id="carousel-title">精选路线</h2>
+          <p>三条经典漫步路线，总有一条适合今天的你。</p>
+        </header>
+
+        <div class="carousel" id="home-carousel" aria-roledescription="carousel" aria-label="精选路线">
+          <div class="carousel__viewport">
+            <div class="carousel__track" id="carousel-track">
+              <figure class="carousel__slide">
+                <img src="assets/a-carousel1.jpg" alt="现代都市天际线">
+                <figcaption>
+                  <span class="carousel__tag">路线一 · 现代中轴</span>
+                  <strong>珠江新城 · 花城广场</strong>
+                </figcaption>
+              </figure>
+              <figure class="carousel__slide">
+                <img src="assets/a-carousel2.jpg" alt="城市建筑群">
+                <figcaption>
+                  <span class="carousel__tag">路线二 · 老城记忆</span>
+                  <strong>陈家祠 · 永庆坊</strong>
+                </figcaption>
+              </figure>
+              <figure class="carousel__slide">
+                <img src="assets/a-carousel3.jpg" alt="城市建筑剪影">
+                <figcaption>
+                  <span class="carousel__tag">路线三 · 山水之间</span>
+                  <strong>越秀公园 · 白云山</strong>
+                </figcaption>
+              </figure>
+            </div>
+          </div>
+          <button type="button" class="carousel__btn carousel__btn--prev" aria-label="上一张">
+            <span aria-hidden="true">‹</span>
+          </button>
+          <button type="button" class="carousel__btn carousel__btn--next" aria-label="下一张">
+            <span aria-hidden="true">›</span>
+          </button>
+          <div class="carousel__dots" id="carousel-dots" role="tablist" aria-label="轮播指示器"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 数字递增：进入视口从 0 递增到目标值 -->
+    <section class="home-section stats-section" id="stats" aria-labelledby="stats-title">
+      <div class="wrap">
+        <header class="section-head reveal">
+          <h2 id="stats-title">漫游广州</h2>
+          <p>几个数字，看见这座城市的密度与温度。</p>
+        </header>
+
+        <div class="stats-grid">
+          <article class="stat-card reveal">
+            <span class="stat-card__icon" aria-hidden="true">🚶</span>
+            <div class="stat-card__num" data-target="36">0</div>
+            <p class="stat-card__label">精选漫步路线</p>
+          </article>
+          <article class="stat-card reveal">
+            <span class="stat-card__icon" aria-hidden="true">📍</span>
+            <div class="stat-card__num" data-target="68">0</div>
+            <p class="stat-card__label">城市地标景点</p>
+          </article>
+          <article class="stat-card reveal">
+            <span class="stat-card__icon" aria-hidden="true">🏮</span>
+            <div class="stat-card__num" data-target="42">0</div>
+            <p class="stat-card__label">地道老字号</p>
+          </article>
+          <article class="stat-card reveal">
+            <span class="stat-card__icon" aria-hidden="true">🛣️</span>
+            <div class="stat-card__num" data-target="128">0</div>
+            <p class="stat-card__label">推荐步行公里</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 特色介绍 -->
+    <section class="home-section features-section" aria-labelledby="features-title">
+      <div class="wrap">
+        <header class="section-head reveal">
+          <h2 id="features-title">为什么是广州</h2>
+          <p>千年港城的三种底色，藏在每一条街巷里。</p>
+        </header>
+
+        <div class="features-grid">
+          <article class="feature-card reveal">
+            <div class="feature-card__media"><img src="assets/a-feature1.jpg" alt="城市文化意象"></div>
+            <div class="feature-card__body">
+              <h3>千年商都</h3>
+              <p>从海上丝路到广交会，开放与务实写进城市的基因。</p>
+            </div>
+          </article>
+          <article class="feature-card reveal">
+            <div class="feature-card__media"><img src="assets/a-feature2.jpg" alt="现代都市意象"></div>
+            <div class="feature-card__body">
+              <h3>现代都市</h3>
+              <p>小蛮腰与花城广场，勾勒出广州向前的天际线。</p>
+            </div>
+          </article>
+          <article class="feature-card reveal">
+            <div class="feature-card__media"><img src="assets/a-feature3.jpg" alt="山水城市意象"></div>
+            <div class="feature-card__body">
+              <h3>山水之城</h3>
+              <p>白云山望城，珠江水穿城，自然与烟火咫尺相邻。</p>
+            </div>
+          </article>
+        </div>
+
+        <div class="section-more reveal">
+          <a href="spots.html" class="more-btn">看全部景点 <span aria-hidden="true">→</span></a>
+          <a href="food.html" class="more-btn more-btn--ghost">寻广州味道 <span aria-hidden="true">→</span></a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- 页脚 -->
+  <footer class="home-footer">
+    <div class="wrap">
+      <div class="home-footer__grid">
+        <div>
+          <h3>City Walk · 广州</h3>
+          <p>一城千年，步履可读。</p>
+        </div>
+        <div>
+          <h4>快速导航</h4>
+          <ul>
+            <li><a href="index.html">首页</a></li>
+            <li><a href="spots.html">景点</a></li>
+            <li><a href="food.html">美食</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>关于本站</h4>
+          <p>网页前端开发课程大作业<br>广州城市漫游主题站点</p>
+        </div>
+      </div>
+      <p class="home-footer__bottom">© 2026 City Walk Guangzhou · 用代码记录一座城</p>
+    </div>
+  </footer>
+
+  <!-- 公共回顶按钮 -->
+  <button type="button" class="to-top" aria-label="回到顶部" title="回到顶部">↑</button>
+
+  <script src="common.js"></script>
+  <script src="index.js"></script>
+</body>
+</html>
