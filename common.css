@@ -162,14 +162,22 @@ button { font-family: inherit; }
 
 /* ---------- 滚动渐入通用基元（.reveal → .visible）----------
    渐进增强：默认内容可见；仅当 JS 正常执行（html.js）时才启用入场动画，
-   避免脚本加载失败时整页内容因 opacity:0 而不可见。 */
+   避免脚本加载失败时整页内容因 opacity:0 而不可见。
+   入场用 animation + 独立的 translate 属性驱动，不占用 transform 与 transition：
+   - transform 留给卡片 hover 做上浮，translate 归位后不再覆盖 hover；
+   - 不占用 transition，卡片的 transform/box-shadow 悬停过渡保持生效。 */
 .js .reveal {
   opacity: 0;
-  transform: translateY(36px);
-  transition: opacity 0.8s ease, transform 0.8s ease;
 }
 
-.js .reveal.visible { opacity: 1; transform: none; }
+.js .reveal.visible {
+  animation: revealIn 0.8s ease both;
+}
+
+@keyframes revealIn {
+  from { opacity: 0; translate: 0 36px; }
+  to   { opacity: 1; translate: 0 0; }
+}
 
 /* ---------- 响应式：760px 以下折叠导航 ---------- */
 @media (max-width: 760px) {
