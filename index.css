@@ -35,10 +35,14 @@
 .hero__overlay {
   position: absolute;
   inset: 0;
-  background: linear-gradient(160deg,
-    rgba(14, 27, 52, 0.72) 0%,
-    rgba(23, 51, 92, 0.48) 45%,
-    rgba(185, 104, 47, 0.42) 100%);
+  /* 中间通透展示夜景，四周暗角聚光；顶部压暗给导航、底部压暗给滚动提示 */
+  background:
+    radial-gradient(ellipse 88% 72% at 50% 46%, rgba(10, 20, 42, 0.12) 0%, rgba(10, 20, 42, 0.52) 100%),
+    linear-gradient(180deg,
+      rgba(10, 20, 42, 0.66) 0%,
+      rgba(12, 28, 54, 0.26) 38%,
+      rgba(12, 28, 54, 0.32) 68%,
+      rgba(8, 16, 34, 0.72) 100%);
 }
 
 .hero__content {
@@ -61,7 +65,7 @@
   line-height: 1.18;
   letter-spacing: 0.04em;
   font-weight: 800;
-  text-shadow: 0 6px 30px rgba(0, 0, 0, 0.35);
+  text-shadow: 0 4px 18px rgba(6, 12, 28, 0.55), 0 0 50px rgba(150, 110, 210, 0.22);
 }
 
 .hero__subtitle {
