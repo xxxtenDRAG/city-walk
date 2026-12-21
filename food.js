@@ -132,6 +132,15 @@
       return !msg;
     }
 
+    // 提交成功后清空表单：只清提示与红/绿边，不再跑校验（否则空值会被判成“此项为必填”）
+    function clearField(id) {
+      var el = document.getElementById(id);
+      var wrap = el && el.closest ? el.closest('.field') : null;
+      var errorEl = document.getElementById(id.replace('msg-', '') + '-error');
+      if (errorEl) errorEl.textContent = '';
+      if (wrap) wrap.classList.remove('is-invalid', 'is-valid');
+    }
+
     fieldIds.forEach(function (id) {
       var input = document.getElementById(id);
       if (input) input.addEventListener('input', function () { updateField(id); });
@@ -161,7 +170,7 @@
       writeMessages(messages.slice(-20));
       renderMessages();
       form.reset();
-      fieldIds.forEach(updateField);
+      fieldIds.forEach(clearField);
     });
   }
 
