@@ -419,3 +419,19 @@
     transform: none;
   }
 }
+
+/* 页脚版权信息：C 自有命名空间，不依赖也不覆盖公共类 */
+.food-footer {
+  margin-top: 2rem;
+  padding: 2rem 1.5rem 3.5rem;
+  border-top: 1px solid #ecdcc8;
+  background: #fdf8f0;
+  text-align: center;
+  color: #8a6a52;
+  font-size: 0.9rem;
+  letter-spacing: 0.04em;
+}
+
+.food-footer p {
+  margin: 0;
+}
