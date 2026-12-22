@@ -6,8 +6,8 @@
   <meta name="description" content="广州城市漫游 · 美食地图，用双列卡片、半星评分、实时校验与本地留言展示广州味道。">
   <title>广州味道 · 广州城市漫游</title>
   <!-- 公共模块由 A 在 a-home 编写并合并进 dev；本页只按约定接口引用，不创建同名文件 -->
-  <link rel="stylesheet" href="common.css">
-  <link rel="stylesheet" href="food.css?v=20261221a">
+  <link rel="stylesheet" href="css/common.css">
+  <link rel="stylesheet" href="css/food.css?v=20261221a">
 </head>
 <body>
   <header class="site-header">
@@ -17,6 +17,7 @@
       <a href="index.html">首页</a>
       <a href="spots.html">景点</a>
       <a href="food.html">美食</a>
+      <a href="mindmap.html">思维导图</a>
     </nav>
   </header>
 
@@ -27,13 +28,13 @@
       <p class="food-hero__intro">从早茶到夜宵，一张舌尖上的漫游地图。</p>
     </section>
 
-    <section class="food-section" aria-labelledby="food-list-title">
+    <section class="food-section" id="food-list" aria-labelledby="food-list-title">
       <div class="section-heading">
         <h2 id="food-list-title">推荐美食</h2>
         <p>给喜欢的味道打个分：悬停预览半星，点击锁定，再点同一星级取消。</p>
       </div>
 
-      <div class="food-grid">
+      <div class="food-grid" id="food-grid">
         <article class="food-card">
           <figure>
             <div class="food-visual food-visual--tea">
@@ -164,7 +165,7 @@
       </div>
     </section>
 
-    <section class="message-section" aria-labelledby="message-title">
+    <section class="message-section" id="messages" aria-labelledby="message-title">
       <div class="section-heading">
         <h2 id="message-title">留下你的味道</h2>
         <p>校验提示实时出现，留言保存在本机浏览器，刷新后依然可见。</p>
@@ -211,7 +212,7 @@
   </button>
 
   <!-- 公共脚本由 A 提供；缺失时本页功能不依赖它 -->
-  <script src="common.js"></script>
-  <script src="food.js?v=20261221b"></script>
+  <script src="js/common.js"></script>
+  <script src="js/food.js?v=20261221b"></script>
 </body>
 </html>

@@ -22,7 +22,7 @@
 .hero__media {
   position: absolute;
   inset: 0;
-  background: url('assets/a-hero.jpg') center / cover no-repeat;
+  background: url('../assets/a-hero.jpg') center / cover no-repeat;
   animation: heroZoom 24s ease-in-out infinite alternate;
   will-change: transform;
 }

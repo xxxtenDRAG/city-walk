@@ -6,8 +6,8 @@
   <meta name="description" content="广州城市漫游 · 景点地图，用 Tab 筛选、详情模态框与加载更多，探索广州地标、老街、园林与人文。">
   <title>景点漫游 · 广州城市漫游</title>
   <!-- 公共模块由 A 在 a-home 编写并合并进 dev；本页只按约定接口引用，不创建同名文件 -->
-  <link rel="stylesheet" href="common.css">
-  <link rel="stylesheet" href="spots.css?v=20261221a">
+  <link rel="stylesheet" href="css/common.css">
+  <link rel="stylesheet" href="css/spots.css?v=20261221a">
 </head>
 <body>
   <header class="site-header">
@@ -17,6 +17,7 @@
       <a href="index.html">首页</a>
       <a href="spots.html">景点</a>
       <a href="food.html">美食</a>
+      <a href="mindmap.html">思维导图</a>
     </nav>
   </header>
 
@@ -60,7 +61,7 @@
       </div>
 
       <!-- Tab 筛选：4 类，事件委托 + 防抖 -->
-      <div class="tabs" role="tablist" aria-label="景点分类">
+      <div class="tabs" id="tabs" role="tablist" aria-label="景点分类">
         <button type="button" class="tab is-active" role="tab" aria-selected="true" data-category="all">全部</button>
         <button type="button" class="tab" role="tab" aria-selected="false" data-category="landmark">地标</button>
         <button type="button" class="tab" role="tab" aria-selected="false" data-category="oldstreet">老街</button>
@@ -134,7 +135,7 @@
   </button>
 
   <!-- 公共脚本由 A 提供；缺失时本页功能不依赖它 -->
-  <script src="common.js"></script>
-  <script src="spots.js?v=20261213c"></script>
+  <script src="js/common.js"></script>
+  <script src="js/spots.js?v=20261213c"></script>
 </body>
 </html>
